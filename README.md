@@ -42,7 +42,7 @@ docker run \
 
 关于参数：
 
-1.如果网络选择bridge或者host，--hostname xubuntu2604必须删除，否则无法启动。此参数主要是固定容器的主机名，防止在wine下安装夸克网盘，在容器参数修改后主机名变动导致的登录账号失效
+1.如果网络选择bridge或者host，--hostname xubuntu必须删除，否则无法启动。此参数主要是固定容器的主机名，防止在wine下安装夸克网盘，在容器参数修改后主机名变动导致的登录账号失效
 
 2.UNPRIVILEGED_USER_UID，UNPRIVILEGED_USER_GID，这两个参数是xrdp登录使用账户的UID和GID，参数默认是和unraid系统nobody:user相匹配，如需改成别的，请在首次创建时修改
 
