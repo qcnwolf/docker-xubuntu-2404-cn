@@ -31,7 +31,7 @@ docker run \
   --device=/dev/dri/card1 \
   --device=/dev/fuse \
   --device=/dev/dri/renderD129 \
-  --hostname xubuntu2604 \
+  --hostname xubuntu \
   --shm-size=8g \
   --cap-add SYS_ADMIN \
   --cap-add MKNOD \
